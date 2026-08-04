@@ -10,9 +10,11 @@
   },
   "dependencies": {
     "next": "16.2.12",
+    "num-words": "^1.2.3",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "sass": "^1.102.0"
+    "sass": "^1.102.0",
+    "uuid": "^14.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

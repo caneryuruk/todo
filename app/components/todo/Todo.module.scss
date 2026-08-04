@@ -1,0 +1,218 @@
+.todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 56px;
+  padding: 0 16px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0;
+}
+
+.content {
+  display: none;
+}
+
+.timeDate {
+  font-size: 0.875rem;
+  color: #999;
+  margin-top: 0.5rem;
+}
+
+.status {
+  font-size: 0.875rem;
+  color: #007bff;
+  margin-top: 0.5rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.editButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.editInput {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  color: #6b6b6b;
+  opacity: 100%;
+}
+
+:global(.dark) .editInput {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.editTextarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  resize: vertical;
+  font-family: inherit;
+  color: #6b6b6b;
+  opacity: 100%;
+}
+
+:global(.dark) .editTextarea {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.editDate {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  color: #6b6b6b;
+  opacity: 100%;
+}
+
+:global(.dark) .editDate::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+:global(.dark) .editDate {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.cancelButton {
+  background-color: #6c757d;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.todoContent {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #333333;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+  opacity: 1;
+}
+
+.completedLabel {
+  color: #6b6b6b;
+  opacity: 100%;
+}
+
+:global(.dark) .completedLabel {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.deleteButton img,
+.editButton img {
+  width: 18px;
+  height: 18px;
+}
+
+.deleteButton:hover,
+.editButton:hover {
+  opacity: 0.6;
+}
+
+.dark {
+  background: #1f2b3d;
+  border-color: #344154;
+  color: #ffffff;
+}
+
+.dark .completed {
+  color: #8b93a0;
+}
+
+.dark .editButton {
+  color: #ffffff;
+}
+
+.dark .deleteButton {
+  color: #ffffff;
+}
+
+.dark .checkbox {
+  color: #ffffff;
+}
+
+.hidden {
+  display: none;
+}
+
+.dark .dark\:hidden {
+  display: none;
+}
+
+.dark .dark\:block {
+  display: block;
+}
